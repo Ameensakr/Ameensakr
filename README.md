@@ -1,10 +1,7 @@
-## Hi 👋
+## Amin Sakr
 
-I'm **Ameen Osama**, a Computer Science student, Competitive Programmer. I enjoy building systems from scratch, solving algorithmic problems, and sharing knowledge.
+`amin@berlin`
+- **role:** Software Engineer Intern @ Snowflake (Metadata & Caching)
+- **trauma:** 2x ICPC Regional Finalist · Codeforces Expert ([Amigoo](https://codeforces.com/profile/Amigoo))
 
-- 🥈 2nd @ Menofia University CPC 2024  
-- 🧠 Expert on Codeforces ([Amigoo](https://codeforces.com/profile/Amigoo))  
-- 🏆 2xACPC Finalist  
-- 👨‍🏫 Head of ICPC Menofia Community
-
- [LinkedIn](https://www.linkedin.com/in/ameen-osama-843939234/)
+[LinkedIn](https://linkedin.com/in/amin-sakr-2b3310450) · [Email](mailto:ameensakr623@gmail.com)
